@@ -1,0 +1,9 @@
+com\mycompany\interviewinsightsplatform\LoginServlet.class
+com\mycompany\interviewinsightsplatform\resources\JakartaEE10Resource.class
+com\mycompany\interviewinsightsplatform\RegisterServlet.class
+com\mycompany\interviewinsightsplatform\UpdatePostServlet.class
+com\mycompany\interviewinsightsplatform\DBConnection.class
+com\mycompany\interviewinsightsplatform\JakartaRestConfiguration.class
+com\mycompany\interviewinsightsplatform\LogoutServlet.class
+com\mycompany\interviewinsightsplatform\AddPostServlet.class
+com\mycompany\interviewinsightsplatform\DeletePostServlet.class
